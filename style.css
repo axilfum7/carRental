@@ -1,0 +1,170 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #1C1C1C;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.header_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header_left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.select_option {
+  display: flex;
+  gap: 16px;
+}
+
+header {
+  background-color: #1c1c1c;
+    padding: 20px;
+    border-bottom: 1px solid #333333;
+}
+
+.category li a {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+
+.select_option select {
+  background-color: transparent;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+  border: none;
+  gap: 8px;
+  display: flex;
+  width: 130px;
+  outline: none;
+}
+
+.header_right{
+    gap: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.header_right a{
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
+
+.radius{
+    width: 58px;
+    height: 58px;
+    background-color: #272727;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+}
+
+.login button{
+width: 142px;
+height: 58px;
+gap: 8px;
+border-radius: 100px;
+background-color: #299764;
+display: flex;
+align-items: center;
+justify-content: center;
+border: none;
+
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+cursor: pointer;
+}
+
+.showcase_img{
+    background: url('./img/car_showcase.png');
+    width: 1200px;
+    height: 500px;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.showcase{
+    margin-top: 20px;
+}
+
+.showcase_img h1{
+font-weight: 600;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+}
+
+.showcase_img h3{
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+}
+
+.showcase_text{
+    position: absolute;
+    top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
